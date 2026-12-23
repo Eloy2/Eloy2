@@ -1,10 +1,12 @@
-### Hi there 👋
-I’m Eloy! I’m a Full Stack Web Developer. I enjoy making user friendly applications that make a positive impact in a person's life. My favorite part of the development process is styling. You can check out some of my work below. Links to app sites are inside each repository.
+# Hi, I'm Eloy 👋
 
-*Contact me: eloydgutierrez@gmail.com*  
-*LinkedIn: [https://www.linkedin.com/in/eloygutierrez/](https://www.linkedin.com/in/eloygutierrez/)*
+QA automation engineer with 5 years of Playwright and TypeScript experience at QA Wolf.
 
-* I have many other hobbies such as video editing and game development.
-* Some of my skills include React.js, Python, and PostgreSQL. Please see my linkedin for a list of all my skills and experiences.
-* I have knowledge and experience dealing with many computer science problems.
+- Built and maintained Playwright/TypeScript test suites for 30+ customers
+- Built internal QA tooling: flaky-test network reports (SQL, Prisma, Redis) and Jira, Slack and Azure DevOps integrations
+- Built Claude skills and MCP tools our QA team used to create tests and triage failures
+- Led a team of 3 to 4 QA engineers
 
+Most of my recent work is in private repositories. A public Playwright framework demo is coming soon.
+
+📫 eloydgutierrez@gmail.com · [LinkedIn](https://www.linkedin.com/in/eloygutierrez/)
